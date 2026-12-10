@@ -1,22 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-label="Divisor dourado com folha élfica">
-  <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#b98a2f" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#f2d492"/>
-      <stop offset="1" stop-color="#b98a2f" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <line x1="40" y1="27" x2="392" y2="27" stroke="url(#gold)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7">
-    <animate attributeName="stroke-dashoffset" values="0;-48" dur="4s" repeatCount="indefinite"/>
-  </line>
-  <line x1="508" y1="27" x2="860" y2="27" stroke="url(#gold)" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7">
-    <animate attributeName="stroke-dashoffset" values="0;48" dur="4s" repeatCount="indefinite"/>
-  </line>
-  <g transform="translate(416 7)">
-    <animateTransform attributeName="transform" type="rotate" values="-4 34 20;4 34 20;-4 34 20" dur="5s" repeatCount="indefinite" additive="sum"/>
-    <path d="M4 30 C22 4 48 -3 68 2 C64 28 44 45 16 45 C7 45 0 39 4 30 Z" fill="#2f7d4f" stroke="#c9a24b" stroke-width="2.5"/>
-    <path d="M10 38 C28 25 45 13 63 4" fill="none" stroke="#f2d492" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <circle cx="398" cy="27" r="3" fill="#f2d492"/>
-  <circle cx="502" cy="27" r="3" fill="#f2d492"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Folha élfica">
+<style>
+ .line { stroke:#c49a45; stroke-width:2; stroke-linecap:round; }
+ .diamond { fill:#2e7d4f; }
+ @media (prefers-color-scheme: dark) { .line { stroke:#d9b45f; } .diamond { fill:#7fd6a4; } }
+</style>
+<defs><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35a35f"/><stop offset="1" stop-color="#14532d"/></linearGradient></defs>
+<path class="line" d="M80 60 H500 M700 60 H1120" stroke-dasharray="7 9"><animate attributeName="stroke-dashoffset" values="0;-160" dur="7s" repeatCount="indefinite"/></path>
+<g fill="#c49a45"><circle cx="250" cy="38" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="950" cy="38" r="3"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="420" cy="84" r="2.4"><animate attributeName="opacity" values=".2;1;.2" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="780" cy="84" r="2.4"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle></g>
+<path class="diamond" d="M520 60 l10,-8 l10,8 l-10,8 Z M660 60 l10,-8 l10,8 l-10,8 Z"/>
+<g transform="translate(600 62) scale(.34)"><animateTransform attributeName="transform" type="rotate" values="-3 0 -118;3 0 -118;-3 0 -118" dur="6s" repeatCount="indefinite" additive="sum"/>
+  <path d="M0,-104 C-30,-132 -78,-142 -116,-122 C-152,-104 -170,-74 -150,-54 C-132,-36 -104,-42 -88,-24 C-70,28 -38,112 0,188 C38,112 70,28 88,-24 C104,-42 132,-36 150,-54 C170,-74 152,-104 116,-122 C78,-142 30,-132 0,-104 Z" fill="url(#leaf)" stroke="#b8b0a0" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M0,-112 L0,178 M0,-78 L-92,-108 M0,-78 L92,-108 M0,-38 L-96,-62 M0,-38 L96,-62 M0,8 L-78,-14 M0,8 L78,-14 M0,54 L-58,34 M0,54 L58,34 M0,100 L-38,82 M0,100 L38,82" fill="none" stroke="#d9f2df" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+</g>
 </svg>

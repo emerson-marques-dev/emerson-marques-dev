@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Emerson Marques — Python, HTML e CSS" width="100%" />
+  <img src="./banner.svg" alt="Emerson Marques — Python, HTML e CSS" width="100%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@ Olá, eu sou o **Emerson Marques**, de **Belo Horizonte/MG** e formado em **Aná
 Trabalho com programação, com foco no básico de **Python, HTML e CSS**, construindo projetos web e sistemas para educação. Também uso **JavaScript** nos projetos e publico sistemas com **Supabase** e **Vercel**.
 
 <p align="center">
-  <img src="./divider.png" alt="" width="72%" />
+  <img src="./divider.svg" alt="" width="72%" />
 </p>
 
 ## O que eu uso
@@ -33,13 +33,11 @@ Trabalho com programação, com foco no básico de **Python, HTML e CSS**, const
 
 | Projeto | O que é |
 | --- | --- |
-| **[Project Manager Futebol](https://github.com/emerson-marques-dev/project-manager-futebol)** | Simulador de carreira de treinador de futebol no navegador, com login por código e saves na nuvem. |
-| **[Mapa de Sala](https://github.com/emerson-marques-dev/mapa-de-sala)** | Organização visual de sala de aula, com mesas, alunos, layouts e impressão. |
 | **[Painel ASSPROM](https://github.com/emerson-marques-dev/Painel_assprom)** | Sistema de gestão de turmas e presença de alunos. |
 | **[Presença ASSPROM](https://github.com/emerson-marques-dev/Preseca_assprom_main)** | Controle de presença escolar com QR Code e GPS. |
 
 <p align="center">
-  <img src="./divider.png" alt="" width="72%" />
+  <img src="./divider.svg" alt="" width="72%" />
 </p>
 
 ## Contato
