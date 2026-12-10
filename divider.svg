@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Folha élfica">
-<style>
- .line { stroke:#c49a45; stroke-width:2; stroke-linecap:round; }
- .diamond { fill:#2e7d4f; }
- @media (prefers-color-scheme: dark) { .line { stroke:#d9b45f; } .diamond { fill:#7fd6a4; } }
-</style>
-<defs><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35a35f"/><stop offset="1" stop-color="#14532d"/></linearGradient></defs>
-<path class="line" d="M80 60 H500 M700 60 H1120" stroke-dasharray="7 9"><animate attributeName="stroke-dashoffset" values="0;-160" dur="7s" repeatCount="indefinite"/></path>
-<g fill="#c49a45"><circle cx="250" cy="38" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="950" cy="38" r="3"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="420" cy="84" r="2.4"><animate attributeName="opacity" values=".2;1;.2" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="780" cy="84" r="2.4"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle></g>
-<path class="diamond" d="M520 60 l10,-8 l10,8 l-10,8 Z M660 60 l10,-8 l10,8 l-10,8 Z"/>
-<g transform="translate(600 62) scale(.34)"><animateTransform attributeName="transform" type="rotate" values="-3 0 -118;3 0 -118;-3 0 -118" dur="6s" repeatCount="indefinite" additive="sum"/>
-  <path d="M0,-104 C-30,-132 -78,-142 -116,-122 C-152,-104 -170,-74 -150,-54 C-132,-36 -104,-42 -88,-24 C-70,28 -38,112 0,188 C38,112 70,28 88,-24 C104,-42 132,-36 150,-54 C170,-74 152,-104 116,-122 C78,-142 30,-132 0,-104 Z" fill="url(#leaf)" stroke="#b8b0a0" stroke-width="7" stroke-linejoin="round"/>
-  <path d="M0,-112 L0,178 M0,-78 L-92,-108 M0,-78 L92,-108 M0,-38 L-96,-62 M0,-38 L96,-62 M0,8 L-78,-14 M0,8 L78,-14 M0,54 L-58,34 M0,54 L58,34 M0,100 L-38,82 M0,100 L38,82" fill="none" stroke="#d9f2df" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="">
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8a6a2f" stop-opacity="0"/><stop offset="0.5" stop-color="#d9b96a"/><stop offset="1" stop-color="#8a6a2f" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#57b878"/><stop offset="1" stop-color="#1f6b43"/>
+  </linearGradient>
+</defs>
+<g fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round">
+  <path d="M40,70 H500" stroke-dasharray="2 14"><animate attributeName="stroke-dashoffset" values="0;-128" dur="7s" repeatCount="indefinite"/></path>
+  <path d="M700,70 H1160" stroke-dasharray="2 14"><animate attributeName="stroke-dashoffset" values="0;128" dur="7s" repeatCount="indefinite"/></path>
+</g>
+<g fill="#d9b96a">
+  <path d="M520,70 l10,-10 10,10 -10,10 Z"><animate attributeName="opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/></path>
+  <path d="M660,70 l10,-10 10,10 -10,10 Z"><animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/></path>
+  <circle cx="300" cy="70" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="70" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+</g>
+<g transform="translate(600 70)">
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-5;5;-5" dur="4.5s" repeatCount="indefinite"/>
+    <path d="M0,-52 C34,-34 42,12 0,58 C-42,12 -34,-34 0,-52 Z" fill="url(#leaf)" stroke="#d9e8c9" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M0,-46 L0,52 M0,-24 C14,-28 24,-36 30,-46 M0,-24 C-14,-28 -24,-36 -30,-46 M0,2 C15,-2 25,-10 32,-20 M0,2 C-15,-2 -25,-10 -32,-20 M0,28 C13,24 22,17 28,8 M0,28 C-13,24 -22,17 -28,8" fill="none" stroke="#eaf5d8" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+    <path d="M0,58 C2,68 8,74 16,78" fill="none" stroke="#d9b96a" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</g>
+<g opacity="0.85">
+  <path d="M455,42 C466,48 468,60 458,68 C448,60 446,48 455,42 Z" fill="#3f9d63"><animateTransform attributeName="transform" type="translate" values="0,0;10,18;0,34" dur="6s" repeatCount="indefinite"/></path>
+  <path d="M745,34 C756,40 758,52 748,60 C738,52 736,40 745,34 Z" fill="#3f9d63"><animateTransform attributeName="transform" type="translate" values="0,0;-10,20;0,38" dur="7s" repeatCount="indefinite"/></path>
 </g>
 </svg>

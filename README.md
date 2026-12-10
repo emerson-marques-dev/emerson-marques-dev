@@ -11,7 +11,11 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-## Sobre
+<p align="center">
+  <img src="./divider.svg" alt="" width="72%" />
+</p>
+
+## 🍃 Sobre
 
 Olá, eu sou o **Emerson Marques**, de **Belo Horizonte/MG** e formado em **Análise e Desenvolvimento de Sistemas**.
 
@@ -21,7 +25,7 @@ Trabalho com programação, com foco no básico de **Python, HTML e CSS**, const
   <img src="./divider.svg" alt="" width="72%" />
 </p>
 
-## O que eu uso
+## 🍃 O que eu uso
 
 - **Python** — lógica, exercícios e automações
 - **HTML e CSS** — páginas e interfaces web
@@ -29,7 +33,11 @@ Trabalho com programação, com foco no básico de **Python, HTML e CSS**, const
 - **Supabase** — banco de dados, autenticação e regras de acesso
 - **Vercel** — publicação dos sistemas
 
-## Projetos em destaque
+<p align="center">
+  <img src="./divider.svg" alt="" width="72%" />
+</p>
+
+## 🍃 Projetos em destaque
 
 | Projeto | O que é |
 | --- | --- |
@@ -40,7 +48,7 @@ Trabalho com programação, com foco no básico de **Python, HTML e CSS**, const
   <img src="./divider.svg" alt="" width="72%" />
 </p>
 
-## Contato
+## 🍃 Contato
 
 <p align="center">
   <a href="https://www.linkedin.com/in/emerson-marques-cs">
@@ -49,6 +57,10 @@ Trabalho com programação, com foco no básico de **Python, HTML e CSS**, const
   <a href="mailto:emerso.bh2011@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail de Emerson Marques" />
   </a>
+</p>
+
+<p align="center">
+  <img src="./divider.svg" alt="" width="72%" />
 </p>
 
 <p align="center"><em>Um passo de cada vez, construindo o caminho com código.</em></p>
