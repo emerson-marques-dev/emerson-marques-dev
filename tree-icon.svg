@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Árvore Branca</title>
+  <desc id="desc">Ícone minimalista da Árvore Branca em linhas douradas e verdes.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Estrelas -->
+    <g fill="#c9a227" stroke="none">
+      <path d="M32 3.5l1.1 2.7 2.9.3-2.2 1.9.7 2.8-2.5-1.5-2.5 1.5.7-2.8-2.2-1.9 2.9-.3z"/>
+      <circle cx="18" cy="10" r="1.35"/>
+      <circle cx="46" cy="10" r="1.35"/>
+      <circle cx="11" cy="18" r="1.1"/>
+      <circle cx="53" cy="18" r="1.1"/>
+    </g>
+
+    <!-- Copa -->
+    <g stroke="#2f6b4f" stroke-width="2.15">
+      <path d="M32 42V24"/>
+      <path d="M32 31c-5.2-1.2-9.4-4.2-12.4-9.1"/>
+      <path d="M32 31c5.2-1.2 9.4-4.2 12.4-9.1"/>
+      <path d="M32 27c-3.8-2.8-6.2-6.5-7.2-11"/>
+      <path d="M32 27c3.8-2.8 6.2-6.5 7.2-11"/>
+      <path d="M32 24c-.4-4 .5-7.6 2.7-10.8"/>
+      <path d="M32 24c.4-4-.5-7.6-2.7-10.8"/>
+      <path d="M25.5 28.5c-4.4-.6-8.2-2.6-11.3-6"/>
+      <path d="M38.5 28.5c4.4-.6 8.2-2.6 11.3-6"/>
+      <path d="M22.8 33.2c-3.7.4-7.1-.5-10.2-2.7"/>
+      <path d="M41.2 33.2c3.7.4 7.1-.5 10.2-2.7"/>
+    </g>
+
+    <!-- Tronco e raízes -->
+    <g stroke="#c9a227" stroke-width="2.35">
+      <path d="M32 42v11"/>
+      <path d="M32 50c-3.8 2.1-7.8 3.2-12 3.2"/>
+      <path d="M32 50c3.8 2.1 7.8 3.2 12 3.2"/>
+      <path d="M32 53c-2.2 2.2-4.9 3.7-8.1 4.5"/>
+      <path d="M32 53c2.2 2.2 4.9 3.7 8.1 4.5"/>
+      <path d="M32 53v5"/>
+    </g>
+  </g>
+</svg>

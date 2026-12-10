@@ -1,66 +1,46 @@
-<p align="center">
-  <img src="./banner.svg" alt="Emerson Marques — Python, HTML e CSS" width="100%" />
-</p>
+<h1>
+  <img src="./tree-icon.svg" alt="" width="34" height="34" valign="middle" />
+  Emerson Marques
+</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+**Desenvolvedor web** · Python, HTML e CSS  
+Belo Horizonte/MG · [LinkedIn](https://www.linkedin.com/in/emerson-marques-cs) · [emerso.bh2011@gmail.com](mailto:emerso.bh2011@gmail.com)
 
-<p align="center">
-  <img src="./divider.svg" alt="" width="72%" />
-</p>
+## Sobre
 
-## 🍃 Sobre
+Formado em Análise e Desenvolvimento de Sistemas, desenvolvo projetos web e sistemas voltados para a educação. Meu foco atual é Python, HTML e CSS, com JavaScript, Supabase e Vercel aplicados nos projetos que construo e publico.
 
-Olá, eu sou o **Emerson Marques**, de **Belo Horizonte/MG** e formado em **Análise e Desenvolvimento de Sistemas**.
+## Tecnologias
 
-Trabalho com programação, com foco no básico de **Python, HTML e CSS**, construindo projetos web e sistemas para educação. Também uso **JavaScript** nos projetos e publico sistemas com **Supabase** e **Vercel**.
-
-<p align="center">
-  <img src="./divider.svg" alt="" width="72%" />
-</p>
-
-## 🍃 O que eu uso
-
-- **Python** — lógica, exercícios e automações
-- **HTML e CSS** — páginas e interfaces web
-- **JavaScript** — interações e funcionalidades dos projetos web
+- **Python** — lógica, automações e exercícios
+- **HTML e CSS** — estrutura e apresentação de páginas web
+- **JavaScript** — funcionalidades e interações nos sistemas
 - **Supabase** — banco de dados, autenticação e regras de acesso
-- **Vercel** — publicação dos sistemas
+- **Vercel** — publicação e hospedagem dos projetos
 
-<p align="center">
-  <img src="./divider.svg" alt="" width="72%" />
-</p>
+## Projetos em destaque
 
-## 🍃 Projetos em destaque
+### [Painel ASSPROM](https://github.com/emerson-marques-dev/Painel_assprom)
 
-| Projeto | O que é |
-| --- | --- |
-| **[Painel ASSPROM](https://github.com/emerson-marques-dev/Painel_assprom)** | Sistema de gestão de turmas e presença de alunos. |
-| **[Presença ASSPROM](https://github.com/emerson-marques-dev/Preseca_assprom_main)** | Controle de presença escolar com QR Code e GPS. |
+Sistema de gestão de turmas e presença de alunos, com áreas de acesso para professores e estudantes.
 
-<p align="center">
-  <img src="./divider.svg" alt="" width="72%" />
-</p>
+**Tecnologias:** HTML, CSS, JavaScript e Supabase.
 
-## 🍃 Contato
+### [Presença ASSPROM](https://github.com/emerson-marques-dev/Preseca_assprom_main)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/emerson-marques-cs">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Emerson Marques" />
-  </a>
-  <a href="mailto:emerso.bh2011@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail de Emerson Marques" />
-  </a>
-</p>
+Sistema web de controle de presença escolar com QR Code, GPS e áreas do aluno e do professor.
 
-<p align="center">
-  <img src="./divider.svg" alt="" width="72%" />
-</p>
+**Tecnologias:** HTML, CSS, JavaScript e Supabase.
 
-<p align="center"><em>Um passo de cada vez, construindo o caminho com código.</em></p>
+## Formação
+
+**Análise e Desenvolvimento de Sistemas** — curso superior concluído.
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/emerson-marques-cs](https://www.linkedin.com/in/emerson-marques-cs)
+- E-mail: [emerso.bh2011@gmail.com](mailto:emerso.bh2011@gmail.com)
+
+---
+
+*Um passo de cada vez, construindo o caminho com código.*
