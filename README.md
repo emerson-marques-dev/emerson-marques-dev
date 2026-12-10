@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cabecalho.png" alt="Emerson Marques — Desenvolvedor web · Python, HTML e CSS · Belo Horizonte/MG" width="100%" />
+  <img src="./cabecalho-animado.svg" alt="Emerson Marques — Desenvolvedor web · Python, HTML e CSS · Belo Horizonte/MG" width="100%" />
 </p>
 
 ## Sobre
