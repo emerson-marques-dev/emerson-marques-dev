@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cabecalho.svg" alt="Emerson Marques — Desenvolvedor web · Python, HTML e CSS · Belo Horizonte/MG" width="100%" />
+  <img src="./cabecalho.png" alt="Emerson Marques — Desenvolvedor web · Python, HTML e CSS · Belo Horizonte/MG" width="100%" />
 </p>
 
 ## Sobre
@@ -23,12 +23,6 @@ Formado em Análise e Desenvolvimento de Sistemas, desenvolvo projetos web e sis
 - **Supabase** — banco de dados, autenticação e regras de acesso
 - **Vercel** — publicação e hospedagem dos projetos
 
-## Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| **[Painel ASSPROM](https://github.com/emerson-marques-dev/Painel_assprom)** | Sistema de gestão de turmas e presença de alunos, com áreas de acesso para professores e estudantes. | HTML, CSS, JavaScript e Supabase |
-| **[Presença ASSPROM](https://github.com/emerson-marques-dev/Preseca_assprom_main)** | Sistema web de controle de presença escolar com QR Code, GPS e áreas do aluno e do professor. | HTML, CSS, JavaScript e Supabase |
 
 ## Formação
 
