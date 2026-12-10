@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Emerson Marques — Python, HTML e CSS</title>
+  <desc id="desc">Paisagem noturna em verde profundo e dourado, com montanhas, árvore branca, folha élfica e caminho iluminado.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071a12"/>
+      <stop offset="0.55" stop-color="#0d2b1d"/>
+      <stop offset="1" stop-color="#123524"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b98a2f"/>
+      <stop offset="0.5" stop-color="#f2d492"/>
+      <stop offset="1" stop-color="#b98a2f"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff7d6" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#f2d492" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f2d492" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pathGlow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6420" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#f2d492" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#sky)"/>
+  <rect x="18" y="18" width="1164" height="324" rx="24" fill="none" stroke="#c9a24b" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="28" y="28" width="1144" height="304" rx="18" fill="none" stroke="#f2d492" stroke-opacity="0.16"/>
+
+  <!-- Lua e estrelas -->
+  <circle cx="1048" cy="72" r="72" fill="url(#moonGlow)"/>
+  <circle cx="1048" cy="72" r="27" fill="#fff3c4"/>
+  <circle cx="1038" cy="64" r="24" fill="#0d2b1d" opacity="0.18"/>
+  <g fill="#ffe9ad">
+    <circle cx="92" cy="62" r="2"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="210" cy="42" r="1.6"><animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="70" r="2.2"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="44" r="1.5"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="680" cy="66" r="2"><animate attributeName="opacity" values="1;0.3;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="812" cy="40" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="112" r="1.8"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="142" r="1.5"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <path d="M610 92l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"><animate attributeName="opacity" values="0.35;1;0.35" dur="4s" repeatCount="indefinite"/></path>
+    <path d="M884 82l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z"><animate attributeName="opacity" values="1;0.35;1" dur="3.6s" repeatCount="indefinite"/></path>
+  </g>
+
+  <!-- Montanhas -->
+  <path d="M0 286 L150 178 L250 238 L392 142 L520 232 L650 156 L790 248 L920 168 L1040 238 L1200 176 L1200 360 L0 360 Z" fill="#0a2116" opacity="0.82"/>
+  <path d="M0 322 L180 238 L330 296 L500 218 L670 300 L830 232 L990 302 L1200 238 L1200 360 L0 360 Z" fill="#06150e"/>
+
+  <!-- Caminho da jornada -->
+  <path d="M118 360 C330 318 470 330 610 302 C760 272 850 292 968 252" fill="none" stroke="url(#pathGlow)" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14">
+    <animate attributeName="stroke-dashoffset" values="0;-64" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M118 360 C330 318 470 330 610 302 C760 272 850 292 968 252" fill="none" stroke="#f2d492" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Árvore branca estilizada -->
+  <g stroke="#f4ecd2" stroke-linecap="round" fill="none">
+    <path d="M982 292 C978 246 982 214 994 184 C1002 164 1000 146 990 128" stroke-width="10"/>
+    <path d="M990 196 C958 178 936 154 928 124 M994 178 C1024 160 1044 136 1052 106 M992 150 C966 136 950 118 944 96 M996 142 C1022 128 1038 110 1044 88 M990 128 C982 106 984 88 996 70" stroke-width="5"/>
+    <path d="M982 292 C958 300 938 306 918 306 M984 292 C1008 302 1030 306 1052 304" stroke-width="6"/>
+  </g>
+  <g fill="#eef3d8">
+    <circle cx="928" cy="118" r="9"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="952" cy="92" r="11"><animate attributeName="opacity" values="1;0.65;1" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="996" cy="64" r="12"><animate attributeName="opacity" values="0.7;1;0.7" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1046" cy="82" r="10"><animate attributeName="opacity" values="1;0.7;1" dur="3.7s" repeatCount="indefinite"/></circle>
+    <circle cx="1058" cy="112" r="9"><animate attributeName="opacity" values="0.65;1;0.65" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="966" cy="132" r="7" opacity="0.9"/>
+    <circle cx="1024" cy="132" r="7" opacity="0.9"/>
+  </g>
+
+  <!-- Folha élfica / broche -->
+  <g transform="translate(92 72)">
+    <animateTransform attributeName="transform" type="rotate" values="-3 0 0;3 0 0;-3 0 0" dur="5s" repeatCount="indefinite" additive="sum"/>
+    <path d="M0 28 C24 -8 58 -18 82 -12 C78 20 52 44 16 48 C6 49 -4 40 0 28 Z" fill="#2f7d4f" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M8 40 C30 24 52 8 76 -8" fill="none" stroke="#f2d492" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28 28 C34 20 36 14 36 6 M46 17 C52 10 54 4 54 -3" fill="none" stroke="#bfe3c8" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Texto -->
+  <text x="92" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#fff7dc" letter-spacing="0.5">Emerson Marques</text>
+  <rect x="96" y="196" width="430" height="3" rx="1.5" fill="url(#gold)">
+    <animate attributeName="width" values="360;430;360" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="96" y="238" font-family="Verdana, Geneva, sans-serif" font-size="27" font-weight="700" fill="#f2d492" letter-spacing="4">PYTHON • HTML • CSS</text>
+  <text x="96" y="274" font-family="Verdana, Geneva, sans-serif" font-size="19" fill="#d9ead9">Projetos web e sistemas para educação</text>
+  <text x="96" y="304" font-family="Verdana, Geneva, sans-serif" font-size="16" fill="#a9c8ae">Belo Horizonte/MG</text>
+</svg>
